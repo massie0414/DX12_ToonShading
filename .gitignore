@@ -1,0 +1,10 @@
+# Build outputs
+bin/
+obj/
+x64/
+*.user
+.vs/
+*.aps
+*.VC.db
+*.VC.opendb
+*.ipch
