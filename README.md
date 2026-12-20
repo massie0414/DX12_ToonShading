@@ -3,6 +3,8 @@
 DirectX 12 で実装したトゥーンシェーディング(セルシェーディング)のサンプルです。
 外部ライブラリを一切使わず、Windows SDK だけでビルドできます。
 
+解説記事: [DirectX 12でトゥーンシェーディング（セルシェーディング＋輪郭線）を実装する](https://massie0414.com/index.php/game_production/directx/directx12/18441/)
+
 ![screenshot](docs/screenshot.png)
 
 ## 特徴
